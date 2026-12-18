@@ -4,9 +4,9 @@ import Fonts from '../components/Fonts.astro';
 import Motion from '../components/Motion.astro';
 
 const profiles = [
-	{ href: "/ulises", name: "Ulises", role: "Ingeniero en Computación" },
-	{ href: "/vicente", name: "Vicente", role: "Ingeniero en Computación" },
-	{ href: "/gabriel", name: "Gabriel", role: "Estudiante" },
+	{ href: "/ulises", name: "Ulises", role: "Ingeniero en Computación", accent: "vm-ulises" },
+	{ href: "/vicente", name: "Vicente", role: "Ingeniero en Computación", accent: "" },
+	{ href: "/gabriel", name: "Gabriel", role: "Estudiante", accent: "vm-gabriel" },
 ];
 ---
 
@@ -32,7 +32,7 @@ const profiles = [
 						href={profile.href}
 						data-reveal
 						style={`--i: ${i + 1}`}
-						class="group flex flex-col bg-(--vm-surface) border border-(--vm-line) rounded-2xl p-7 hover:border-(--vm-accent) hover:-translate-y-1 transition duration-200"
+						class={`${profile.accent} group flex flex-col bg-(--vm-surface) border border-(--vm-line) rounded-2xl p-7 hover:border-(--vm-accent) hover:-translate-y-1 transition duration-200`}
 					>
 						<div class="flex justify-between items-start mb-16">
 							<span class="vm-mono text-(--vm-muted)">{String(i + 1).padStart(2, "0")}</span>

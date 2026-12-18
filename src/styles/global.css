@@ -82,6 +82,29 @@ html {
   }
 }
 
+/* Color destacador por perfil (Vicente usa el azul por defecto) */
+.vm-ulises {
+  --vm-accent: #7c3aed;
+  --vm-accent-soft: #efe7fd;
+}
+
+.vm-gabriel {
+  --vm-accent: #0f8a6a;
+  --vm-accent-soft: #dcf3ea;
+}
+
+@media (prefers-color-scheme: dark) {
+  .vm-ulises {
+    --vm-accent: #b69cff;
+    --vm-accent-soft: #2a1f47;
+  }
+
+  .vm-gabriel {
+    --vm-accent: #4fd1a5;
+    --vm-accent-soft: #143329;
+  }
+}
+
 .vm-display {
   font-weight: 700;
   letter-spacing: -0.04em;

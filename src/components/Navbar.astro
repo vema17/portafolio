@@ -1,16 +1,18 @@
 ---
 interface Props {
   title?: string;
+  links?: { href: string; label: string }[];
 }
 
-const { title = "Vicente Muñoz" } = Astro.props;
-
-const links = [
-  { href: "#habilidades", label: "Habilidades" },
-  { href: "#practicas", label: "Prácticas" },
-  { href: "#trabajos", label: "Trabajos" },
-  { href: "#contacto", label: "Contacto" },
-];
+const {
+  title = "Vicente Muñoz",
+  links = [
+    { href: "#habilidades", label: "Habilidades" },
+    { href: "#practicas", label: "Prácticas" },
+    { href: "#trabajos", label: "Trabajos" },
+    { href: "#contacto", label: "Contacto" },
+  ],
+} = Astro.props;
 ---
 
 <nav class="sticky top-0 z-50 border-b border-(--vm-line) bg-(--vm-paper)/85 backdrop-blur">
