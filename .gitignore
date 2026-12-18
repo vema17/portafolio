@@ -27,3 +27,6 @@ pnpm-debug.log*
 .idea/
 
 .vercel
+
+# unslop-anything
+.unslop-anything/

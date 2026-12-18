@@ -28,7 +28,6 @@ const projects = [
 <section id="trabajos" class="py-20 md:py-28">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
     <header class="mb-12 md:mb-16" data-reveal>
-      <p class="vm-mono text-(--vm-accent) mb-3">03 — Trabajos</p>
       <h2 class="vm-display text-3xl md:text-5xl">Trabajos realizados</h2>
     </header>
 
@@ -40,10 +39,9 @@ const projects = [
           rel="noopener"
           data-reveal
           style={`--i: ${i}`}
-          class="group flex flex-col bg-(--vm-surface) border border-(--vm-line) rounded-2xl p-7 hover:border-(--vm-accent) hover:-translate-y-1 transition duration-200"
+          class="group flex flex-col bg-(--vm-surface) border border-(--vm-line) rounded-2xl p-7 hover:border-(--vm-accent) transition-colors duration-200"
         >
-          <div class="flex justify-between items-start mb-10">
-            <span class="vm-mono text-(--vm-muted)">{String(i + 1).padStart(2, "0")}</span>
+          <div class="flex justify-end mb-10">
             <span class="text-2xl leading-none text-(--vm-muted) group-hover:text-(--vm-accent) group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition" aria-hidden="true">↗</span>
           </div>
           <h3 class="vm-display text-2xl mb-3">{project.title}</h3>

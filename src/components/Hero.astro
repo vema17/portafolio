@@ -14,18 +14,17 @@ const facts = [
   <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-28">
     <div class="grid md:grid-cols-12 gap-12 md:gap-8 items-end">
       <div class="md:col-span-7">
-        <p class="vm-mono inline-flex items-center gap-2 text-(--vm-muted) mb-8">
-          <span class="w-2 h-2 rounded-full bg-(--vm-muted)"></span>
+        <p class="vm-mono text-(--vm-muted) mb-8">
           No disponible
         </p>
         <h1 class="vm-display text-6xl sm:text-7xl lg:text-8xl leading-none mb-8" aria-label="Vicente Muñoz" data-type>
           <span class="block" data-type-line>Vicente</span>
           <span class="block" data-type-line>Muñoz</span>
         </h1>
-        <h2 class="text-xl md:text-2xl text-(--vm-accent) font-medium mb-10" data-reveal>
+        <p class="text-xl md:text-2xl text-(--vm-accent) font-medium mb-10">
           Ingeniero en Computación
-        </h2>
-        <div class="flex flex-wrap gap-3" data-reveal style="--i: 1">
+        </p>
+        <div class="flex flex-wrap gap-3">
           <a
             href="#trabajos"
             class="bg-(--vm-ink) text-(--vm-paper) px-6 py-3 rounded-full font-medium hover:bg-(--vm-accent) transition-colors"
@@ -41,7 +40,7 @@ const facts = [
         </div>
       </div>
 
-      <aside class="md:col-span-5 lg:col-span-4 lg:col-start-9" data-reveal style="--i: 2">
+      <aside class="md:col-span-5 lg:col-span-4 lg:col-start-9">
         <dl class="border-t border-(--vm-ink)">
           {facts.map((fact) => (
             <div class="flex justify-between gap-6 py-3 border-b border-(--vm-line)">

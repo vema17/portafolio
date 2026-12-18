@@ -1,15 +1,13 @@
 ---
 // Animaciones del tema .vm: efecto de tipeo ([data-type]) y aparición al hacer scroll ([data-reveal]).
-// Debe ir antes del contenido para que la clase vm-js exista antes del primer pintado.
 ---
-
-<script is:inline>
-  document.documentElement.classList.add('vm-js');
-</script>
 
 <script>
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
+
+  // La clase se pone aquí y no antes: si este script no corre, el contenido queda visible
+  if (!reduceMotion) document.documentElement.classList.add('vm-js');
 
   const observer = new IntersectionObserver(
     (entries) => {

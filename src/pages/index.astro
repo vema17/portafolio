@@ -18,24 +18,21 @@ const profiles = [
 		<div class="relative max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-16 md:py-24">
 			<header class="mb-12 md:mb-16">
 				<p class="vm-mono text-(--vm-accent) mb-4">Portafolios de UVG</p>
-				<h1 class="vm-display text-4xl sm:text-5xl lg:text-6xl leading-tight mb-6" aria-label="Selecciona un perfil" data-type>
-					<span data-type-line>Selecciona un perfil</span>
+				<h1 class="vm-display text-4xl sm:text-5xl lg:text-6xl leading-tight mb-6">
+					Selecciona un perfil
 				</h1>
-				<p class="text-lg text-(--vm-muted)" data-reveal>
+				<p class="text-lg text-(--vm-muted)">
 					Explora los portafolios
 				</p>
 			</header>
 
 			<div class="grid md:grid-cols-3 gap-6">
-				{profiles.map((profile, i) => (
+				{profiles.map((profile) => (
 					<a
 						href={profile.href}
-						data-reveal
-						style={`--i: ${i + 1}`}
-						class={`${profile.accent} group flex flex-col bg-(--vm-surface) border border-(--vm-line) rounded-2xl p-7 hover:border-(--vm-accent) hover:-translate-y-1 transition duration-200`}
+						class={`${profile.accent} group flex flex-col bg-(--vm-surface) border border-(--vm-line) rounded-2xl p-7 hover:border-(--vm-accent) transition-colors duration-200`}
 					>
-						<div class="flex justify-between items-start mb-16">
-							<span class="vm-mono text-(--vm-muted)">{String(i + 1).padStart(2, "0")}</span>
+						<div class="flex justify-end mb-16">
 							<span class="text-2xl leading-none text-(--vm-muted) group-hover:text-(--vm-accent) group-hover:translate-x-1 transition" aria-hidden="true">→</span>
 						</div>
 						<h2 class="vm-display text-4xl mb-2">{profile.name}</h2>
